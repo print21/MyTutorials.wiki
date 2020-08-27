@@ -1,1 +1,1 @@
-Welcome to the MyTutorials wiki!
+Some qt notes.
