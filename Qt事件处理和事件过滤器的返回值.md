@@ -44,4 +44,4 @@ Case4:
 `myObject->installEventFilter(b);`
 
 那么当有Event到来的时候，是a::eventFilter 还是 b::eventFilter 先收到Event呢？
-答案是b::eventFilter会收先手到event，ab如果不做处理，ba::eventFilter才会收到。
+答案是b::eventFilter会收先手到event，b如果不做处理，a::eventFilter才会收到。
