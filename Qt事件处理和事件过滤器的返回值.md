@@ -12,6 +12,7 @@
 
 Case 1:
 `qApp->installEventFilter(a);
+
 a->installEventFilter(b);`
 
 那么当有Event到来的时候，是a::eventFilter 还是 b::eventFilter 先收到Event呢？
@@ -19,6 +20,7 @@ a->installEventFilter(b);`
 
 Case 2:
 `qApp->installEventFilter(a);
+
 qApp->installEventFilter(b); `
 
 那么当有Event到来的时候，是a::eventFilter 还是 b::eventFilter 先收到Event呢？
@@ -26,6 +28,7 @@ qApp->installEventFilter(b); `
 
 Case 3:
 `myObject->installEventFilter(a);
+
 a->installEventFilter(b);`
 
 那么当有Event到来的时候，是a::eventFilter 还是 b::eventFilter 先收到Event呢？
@@ -33,6 +36,7 @@ a->installEventFilter(b);`
 
 Case4:
 `myObject->installEventFilter(a);
+
 myObject->installEventFilter(b);`
 
 那么当有Event到来的时候，是a::eventFilter 还是 b::eventFilter 先收到Event呢？
